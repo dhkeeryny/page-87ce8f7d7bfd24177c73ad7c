@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "37edffb414387a64bc435935",
+  "owner": "dhkeeryny",
+  "repo": "page-87ce8f7d7bfd24177c73ad7c",
+  "title": "Tblack机场(Tblack)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "87ce8f7d7bfd24177c73ad7c",
+      "a": "Tblack机场(Tblack)",
+      "b": "2027官方最新地址导航",
+      "entity": "Tblack机场(Tblack)",
+      "brand": "Tblack机场(Tblack)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "24ca2d0cc5e88b5373324b02e8032ced08046de69606c77457e59df0f8ff370e",
+      "content": {
+        "primary_entity": "Tblack机场(Tblack)",
+        "keyword1": "Tblack机场(Tblack)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，手机、电脑与路由器均有对应版本。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，按文档完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "订阅配置从套餐开始",
+          "AI_DESCRIPTION": "，Tblack机场提供基础版、旗舰版与团队版三档套餐，月付或年付均可选择。基础版每月100GB流量、支持3台设备，旗舰版每月300GB、支持5台设备并带IPLC专线，团队版每月1000GB、支持20台设备与专属路由。按设备安装客户端后，导入订阅即可在手机、电脑或路由器上使用。",
+          "AI_FEATURES_INTRO": "围绕套餐选择、设备需求与订阅周期，快速找到匹配方案。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版适合单人或少量设备，旗舰版兼顾流量与设备数，团队版面向多设备与大流量场景。",
+          "AI_FEATURE_TEXT_2": "手机、电脑与路由器各有对应客户端，按设备类型选择版本后导入订阅即可使用。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省，基础版年付¥150，旗舰版年付¥350，团队版年付¥850。",
+          "AI_FEATURE_TITLE_1": "套餐匹配",
+          "AI_FEATURE_TITLE_2": "设备适配",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "三步完成选择、适配与订阅配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "Tblack机场提供基础版、旗舰版与团队版三档套餐，覆盖不同流量与设备数量需求。按设备安装客户端并导入订阅后，可在手机、电脑与路由器上使用。",
+          "AI_HERO_SUBTITLE": "三档套餐按设备量选择",
+          "AI_HIGHLIGHT_1": "基础版每月100GB，支持3台设备",
+          "AI_HIGHLIGHT_2": "旗舰版每月300GB，支持5台设备",
+          "AI_HIGHLIGHT_3": "团队版每月1000GB，支持20台设备",
+          "AI_PLANS_INTRO": "对比流量、设备数量与线路，按使用规模选套餐。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按每月流量与同时在线设备数量，从基础版、旗舰版、团队版中选定套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的客户端与设备类型，确认手机、电脑或路由器是否匹配。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "Tblack机场套餐与客户端",
+          "AI_FAQ_ANSWER_1": "在套餐页查看各版本流量与设备数上限，结合常用设备数量和月均用量选择。基础版100GB适合轻度使用，旗舰版300GB适合多设备，团队版1000GB适合高用量或多人共享。",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台。选择时可先统计手机、电脑、平板等常用设备的数量，避免超出同时在线限制。",
+          "AI_FAQ_ANSWER_3": "按年付价格为基础版150元、旗舰版350元、团队版850元，相较月付相当于节省两个月费用。如果计划长期使用，年付是更经济的计费方式。",
+          "AI_FAQ_ANSWER_4": "不同系统的客户端及配置方式有差异，建议根据手机、电脑或路由器的系统类型选择对应客户端，并参考其订阅导入说明完成设置。",
+          "AI_FAQ_ANSWER_5": "旗舰版用户可获得IPLC专线游戏加速优化和7x24优先工单支持。基础版使用普通线路节点池，团队版提供VIP专属高带宽节点和专属客户经理服务。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "如何选择适合自己的套餐？",
+          "AI_FAQ_QUESTION_2": "不同套餐支持的设备数量有何区别？",
+          "AI_FAQ_QUESTION_3": "按年付与按月付价格相差多少？",
+          "AI_FAQ_QUESTION_4": "在不同系统上怎样配置订阅？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版有哪些额外权益？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "loveduyu.cn",
+    "host": "loveduyu.cn"
+  },
+  "file_hashes": {
+    "index.html": "fdc7a99d413f2d9804602b95b2b5e93cba61b2a5b3f2dc6642c34b818f126729",
+    "sitemap.xml": "0cb2a3ab7c03c786ed43a7961cdc93beede9b9bdb408b70e50003385117cce8a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "154c41e348a5b53694ecfe7e6df43dcae663c3d457f9a6201896f8b21a634b2e",
+    "robots.txt": "bcb4eecda19f38fd01f0b454b89feb8493edda1c4fcb4c1b8363b296dafc7a86",
+    "3c3ab367ed209ca70ffa932b28a72188.txt": "1e46c7228199c505ffff3940b3fb99cf79224d10a31ff9879c59e5f7c6699c4e"
+  },
+  "revision": "c266922a2c9f8f6b9c5dd9bd3140678d2af84dd2d5421fe90d9e81b738dbee33"
+}
